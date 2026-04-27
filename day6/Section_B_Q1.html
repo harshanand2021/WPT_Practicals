@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 1</title>
+    <script>
+
+        var stud = []
+        function save(event) {
+            event.preventDefault()
+            var Mname = document.getElementById("f1").value
+            var Aname = document.getElementById("f2").value
+            var Rdate = document.getElementById("f3").value
+
+            var Mtype = document.getElementsByName("movietype")
+            var arr = ""
+
+            for (var i = 0; i < Mtype.length; i++) {
+                if (Mtype[i].checked) {
+                    arr = arr + Mtype[i].value + ","
+                }
+            }
+
+            var Langtype = document.getElementsByName("language").value
+     
+
+
+            var showTime = document.getElementById("f6").value
+
+            if (validateInput()) {
+                var temp = {
+                    name: Mname,
+                    actor: Aname,
+                    ReDate: Rdate,
+                    MovType: arr,
+                    Language: Langtype,
+                    Time: showTime
+                }
+                stud.push(temp)
+            }
+            displayTable()
+        }
+
+        function displayTable() {
+            var htmlStr = " "
+            for (var i = 0; i < stud.length; i++) {
+                htmlStr = htmlStr + `<tr>
+                                            <td>${stud[i].name}</td>
+                                            <td>${stud[i].actor}</td>
+                                            <td>${stud[i].Redate}</td>
+                                            <td>${stud[i].MovType}</td>
+                                            <td>${stud[i].Language}</td>
+                                            <td>${stud[i].Time}</td>
+                                         </tr>`
+            }
+            document.getElementById("tableBody").innerHTML = htmlStr
+        }
+
+        function validateInput() {
+            var name = document.getElementById("f1").value
+            if (name.length <= 5) {
+                document.getElementById("tableBody").innerHTML = "Enter valid Input"
+                return false
+            }
+            else {
+                document.getElementById("tableBody").innerHTML = ""
+                return true
+            }
+
+            var actor = document.getElementById("f2").value
+            if (actor.length != 3) {
+                document.getElementById("tableBody").innerHTML = "Enter valid Input"
+            }
+            else {
+                document.getElementById("tableBody").innerHTML = " "
+            }
+        }
+
+
+    </script>
+</head>
+
+<body>
+    <form id="frm">
+
+        Enter Movie Name : <input type="text" id="f1">
+        <br>
+        Enter Actor Name : <input type="text" id="f2">
+        <br>
+        Enter Release date : <input type="date" id="f3">
+        <br>
+
+        Enter Movie Type :
+        <input type="checkbox" id="f4" value="2D" name="movietype">2D
+        <input type="checkbox" id="f4" value="3D" name="movietype">3D
+        <input type="checkbox" id="f4" value="IMAX" name="movietype">IMAX
+        <br>
+
+        Enter Language:
+        <input type="radio" id="f5" value="English" name="language">English
+        <input type="radio" id="f5" value="Hindi" name="language">Hindi
+        <br>
+
+        Enter Time:
+        <input type="datetime-local" id="f6">
+        <br>
+
+        <button>SAVE</button>
+    </form>
+
+    <div>
+        <table border="1px solid black">
+            <thead>
+                <tr>
+                    <td>Movie Name</td>
+                    <td>Actor</td>
+                    <td>Release Date</td>
+                    <td>Movie Type</td>
+                    <td>Language</td>
+                    <td>Time of Movie</td>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+    </div>
+</body>
+
+<script>
+    document.getElementById("frm").addEventListener("submit", save)
+</script>
+
+</html>
+
+
+<!-- 
+
+1. Write js code to read movie data from user and show in table and apply following validation
+Movie Fields : movieName, actor, release,Movie type(2d,3d,IMAX)(use checkbox), language(Use
+radio button), show time(Use input type=datetime-local)
+a)Movie Name must be of at least 5 characters
+b)Actor name must be of at 3 chars 
+
+-->

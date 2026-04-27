@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 3</title>
+
+    <script>
+        var arr = []
+        for(var i=0; i<3; i++){
+            var m = prompt("Enter Movie Name")            
+            var p = prompt("Enter Price")            
+            var s = prompt("Enter Seat Number")            
+            var temp = {
+                movie: m,
+                price: p,
+                seat: s
+            }
+            arr.push(temp)
+        }
+
+        var htmlStr = '<table border = 1px solid black ><tr><td>Movie Name</td><td>Price</td><td>Seat Number</td>'
+            for(var i=0; i<3; i++){
+                htmlStr = htmlStr + `<tr>
+                                    <td>${arr[i].movie}</td>
+                                    <td>${arr[i].price}</td>
+                                    <td>${arr[i].seat}</td>
+                                    </tr>`
+            }
+            htmlStr = htmlStr + '</table>'
+            document.write(htmlStr)
+
+    </script>
+
+</head>
+
+<body>
+
+</body>
+
+</html>
+
+
+<!-- 1.Write a calculator program.Create two input box and five button add,substract,multiply divide,
+modulas
+
+2.Write a code to accept name of Friends name from user and show in list using DOM
+
+3.Create a web page and take 3 Movies details and show in table
+Movies property : Movie Name,Price,Seat -->

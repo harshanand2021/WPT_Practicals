@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 1</title>
+    
+    <style>
+
+    </style>
+    <script>
+        function add(){
+            var num1 = document.getElementById("n1").value
+            var num2 = document.getElementById("n2").value
+            
+            num3 = Number(num1) + Number(num2)
+            // console.log(num3)
+            document.getElementById("ans").innerHTML = "Ans : " + num3
+        }
+
+        function substract(){
+            var num1 = document.getElementById("calc").value
+            var num2 = document.getElementById("calc").value
+
+            num3 = num1 - num2
+
+            document.getElementById("ans").innerHTML = "Ans : " + num3
+        }
+
+        function multiply() {
+            var num1 = document.getElementById("calc").value
+            var num2 = document.getElementById("calc").value
+
+            num3 = num1 * num2
+
+            document.getElementById("ans").innerHTML = "Ans : " + num3
+       }
+
+        function divide() {
+            var num1 = document.getElementById("calc").value
+            var num2 = document.getElementById("calc").value
+
+            num3 = num1 / num2
+
+            document.getElementById("ans").innerHTML = "Ans : " + num3
+        }
+
+    </script>
+
+</head>
+<body>
+    <input type="text" id="n1">Number_1
+    <input type="text" id="n2">Number_2
+
+    <button id="add">Add</button>
+    <button id="sub">Sunstract</button>
+    <button id="mul">Multiply</button>
+    <button id="divide">Divide</button>
+    
+    <div id="ans" width=" 100px" height=" 100px">
+        ans
+    </div>
+</body>
+<script>
+    document.getElementById("add").addEventListener("click", add)
+    document.getElementById("sub").addEventListener("click", substract)
+    document.getElementById("add").addEventListener("click", multiply)
+    document.getElementById("add").addEventListener("click", divide)
+</script>
+
+</html>
+
+
+<!-- 
+
+1. Write a calculator program.Create two input box and five button add,substract,multiply divide,
+modulas 
+
+-->
