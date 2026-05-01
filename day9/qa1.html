@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <title>Movies</title>
+</head>
+
+<body>
+    <div class="container">
+        <form onsubmit="saveData()">
+            <div class="mb-3">
+                <label for="exampleMovieInput1" class="form-label">Movie Name</label>
+                <input type="text" class="form-control">
+            </div>
+
+            <div class="mb-3">
+                <label for="exampleMovieInput2" class="form-label">Price $</label>
+                <input type="number" class="form-control" min="400">
+            </div>
+
+            <div class="mb-3 from-check">
+                <input type="radio" id="exampleCheck1" class="form-check-input">
+                <label for="exampleCheck1" class="form-check-label">Recliner</label>
+
+                <input type="radio" id="exampleCheck1" class="form-check-input">
+                <label for="exampleCheck1" class="form-check-label">Gold</label>
+
+                <input type="radio" id="exampleCheck1" class="form-check-input">
+                <label for="exampleCheck1" class="form-check-label">Silver</label>
+
+            </div>
+
+            <button class="btn btn-primary" type="submit" onclick="addMovieBtn">Submit</button>
+        </form>
+    </div>
+
+
+    <script>
+
+        $('#addMovieBtn').on('click', function () {
+                // 1. Get values from inputs
+                let name = $('#movieName').val();
+                let lang = $('input[name="language"]:checked').val(); // Get selected radio
+
+                // 2. Get multiple checkbox values
+                let types = [];
+                $('.movie-type:checked').each(function () {
+                    types.push($(this).val());
+                });
+
+                // 3. Append to table
+                // Hint: Use the .append() method
+            });
+
+        function saveData() {
+
+            let movieData = []
+
+            let movie = [{
+                name: "Dhoom 4",
+                price: 400,
+                seat: ["Recliner", "Gold", "Silver"]
+            }]
+
+            movieData.push(movie)
+
+            let display = document.getElementsByClassName("")
+        }
+    </script>
+</body>
+
+</html>

@@ -19,10 +19,7 @@
             text-align: left;
             font: 12px Arial, Helvetica, sans-serif;
             font-size: 13px;
-            color: #112c58;
-            background: #EEEFE4;
-            background-image: url(images/background.png);
-            background-repeat: repeat-x;
+            background: linear-gradient(to top, #386fc8, #061e45);
         }
 
         #menu a {
@@ -48,14 +45,15 @@
             display: block;
             height: auto;
             position: relative;
-            width: 960px;
+            width: 970px;
             height: 85px;
             background-color: #112c58;
         }
 
         #header {
             height: 85px;
-            width: 960px;
+            width: 1000px;
+            background: linear-gradient(to left, #06275b, #061e45);
         }
 
         #header h1 {
@@ -110,40 +108,39 @@
             background-image: url(images/leftmenu_top.png);
         } */
 
-        #left-menu-main {
+        .left-menu-main {
             list-style: none;
-            padding: 0px;
+            align-items: center;
+            padding: 10px;
             width: 204px;
-            color: black;
+            gap: 7;
+            color: whitesmoke;
             background-color: #1C478E;
-            padding-left: 5px;
             margin-left: 2px;
-            padding-bottom: 14px;
         }
 
-        #left-menu-main h3 {
+        .left-menu-main h3 {
             list-style: none;
-            padding: 0px;
+            padding: 10px;
             width: 204px;
             color: #FFFFFF;
-            padding-left: 10px;
-            padding-bottom: 14px;
+            gap: 4;
         }
 
-        #left-menu-main ul {
+        .left-menu-main ul {
             list-style: none;
             padding: 0px;
             width: 204px;
         }
 
-        #left-menu-main ul li {
+        .left-menu-main ul li {
             list-style: none;
             padding: 0px;
             width: 204px;
             text-align: left;
         }
 
-        #left-menu-main ul li a,
+        /* #left-menu-main ul li a,
         #left-menu-main ul li a:visited {
             display: block;
             list-style: none;
@@ -160,7 +157,7 @@
             text-decoration: none;
             font-size: 15px;
             font-weight: bold;
-        }
+        } */
 
         #leftmenu_bottom {
             width: 204px;
@@ -170,21 +167,16 @@
 
 
 
-        #content {
+        .content {
             display: block;
             float: left;
             width: 689px;
-            height: auto;
-            padding-left: 10px;
-            padding-top: 15px;
-            padding-right: 10px;
-            padding-bottom: 5px;
+            height: 700px;
+            padding: 10px;
         }
 
-        #content-main {
-            background-image: url(images/main_back.png);
-            background-repeat: repeat-y;
-            width: 659px;
+        .content-main {
+            width: 670px;
             padding-left: 15px;
             padding-right: 15px;
         }
@@ -228,7 +220,18 @@
         #left-menu {
             display: flex;
             margin-top: 10px;
+            gap: 5;
         }
+
+        #left-menu-main {
+            align-items: baseline;
+            gap: 5;
+        }
+
+        .right{
+
+        }
+
     </style>
 
 </head>
@@ -264,77 +267,80 @@
             </ul>
         </div>
 
-        <div id="left-menu">
-
-            <div id="left-menu-main">
-                <h3>Links</h3>
-                <ul>
-                    <li>SEO</li>
-                    <li>PHP</li>
-                    <li>Ajax</li>
-                    <li>jQuery</li>
-                    <li>Web Design</li>
-                    <li>Web Programming</li>
-                    <li>Content Creation</li>
-                    <li>Internet Marketing</li>
-                    <li>XHTML Templates</li>
-                </ul>
+        <div class="content">
+            <div class="left-menu">
+    
+                <div id="left-menu-list">
+                    <h3>Links</h3>
+                    <ul>
+                        <li>SEO</li>
+                        <li>PHP</li>
+                        <li>Ajax</li>
+                        <li>jQuery</li>
+                        <li>Web Design</li>
+                        <li>Web Programming</li>
+                        <li>Content Creation</li>
+                        <li>Internet Marketing</li>
+                        <li>XHTML Templates</li>
+                    </ul>
+                </div>
             </div>
-        </div>
-
-        <div id="content">
-        
-            <div id="content-main">
-        
-                <h2>
-                    You may use this template in any manner you like. All I ask is that you leave the link back to
-                    my site at the bottom of
-                    the page
-                </h2>
-        
+            <div id="right">
+            
+                <div class="content-main">
+            
+                    <h2>
+                        You may use this template in any manner you like. All I ask is that you leave the link back to
+                        my site at the bottom of
+                        the page
+                    </h2>
+            
+                    <p>&nbsp;</p>
+                    <p>&nbsp;</p>
+            
+                    <h3>Template Notes</h3>
+                    <p>
+                        The main image can be changed by either replacing the current image with another one of the same
+                        size (900x402), or
+                        using a new one of what ever dimensions you'd like. If you choose the latter, you must open up
+                        style.css and change the
+                        dimensions of #mainpic, as well as the file name if that is different. If you would like to move
+                        the heading around in
+                        the above image, find "#mainpic h1" in style.css and modify it's "left" and "top" properties,
+                        this is also true for the
+                        h2 tag
+                    </p>
+                </div>
+            
                 <p>&nbsp;</p>
+                <h3>More Information</h3>
+                <p>I decided to leave the content portion open for the templates users to do as they wish with a blank
+                    canvas. I don't
+                    like
+                    to restrict my users too much, and for this reason I leave the defining of any content related
+                    styles to you.</p>
+            
                 <p>&nbsp;</p>
-        
                 <h3>Template Notes</h3>
                 <p>
                     The main image can be changed by either replacing the current image with another one of the same
                     size (900x402), or
                     using a new one of what ever dimensions you'd like. If you choose the latter, you must open up
-                    style.css and change the
-                    dimensions of #mainpic, as well as the file name if that is different. If you would like to move
-                    the heading around in
-                    the above image, find "#mainpic h1" in style.css and modify it's "left" and "top" properties,
-                    this is also true for the
-                    h2 tag
+                    style.css and change
+                    the
+                    dimensions of #mainpic, as well as the file name if that is different. If you would like to move the
+                    heading around
+                    in
+                    the above image, find "#mainpic h1" in style.css and modify it's "left" and "top" properties, this
+                    is also true for
+                    the
+                    h2 tag.
                 </p>
+            
             </div>
-        
-            <p>&nbsp;</p>
-            <h3>More Information</h3>
-            <p>I decided to leave the content portion open for the templates users to do as they wish with a blank
-                canvas. I don't
-                like
-                to restrict my users too much, and for this reason I leave the defining of any content related
-                styles to you.</p>
-        
-            <p>&nbsp;</p>
-            <h3>Template Notes</h3>
-            <p>
-                The main image can be changed by either replacing the current image with another one of the same
-                size (900x402), or
-                using a new one of what ever dimensions you'd like. If you choose the latter, you must open up
-                style.css and change
-                the
-                dimensions of #mainpic, as well as the file name if that is different. If you would like to move the
-                heading around
-                in
-                the above image, find "#mainpic h1" in style.css and modify it's "left" and "top" properties, this
-                is also true for
-                the
-                h2 tag.
-            </p>
-        
         </div>
+
+
         <div id="footer">
             <h3>
                 <a href="#">florida web design</a>
