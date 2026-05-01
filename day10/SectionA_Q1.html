@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script src="https://code.jquery.com/jquery-4.0.0.js"
+        integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <button type="button" id="btn" class="btn btn-primary"> SHOW</button>
+
+    <!-- <div id="hide-text" style="width: 100px ; height:123px; background-color: green ">
+        This is hide
+    </div> -->
+
+    <!-- <div id="show-text" style="width: 200px ; height: 361px; background-color: red; display: none ">
+        This is show
+    </div> -->
+
+    <!-- <div id="fade-text" style="width: 200px ; height: 361px; display: none "> -->
+    <div style="background-color: red" id="d1">This is fade 1</div>
+    <div style="background-color: greenyellow " id="d2">This is fade 2</div>
+    <div style="background-color: blue" id="d3">This is fade 3</div>
+    <!-- </div> -->
+
+    <div id="add"></div>
+</body>
+
+<script>
+    // $("btn").on("click", function () {
+    //     $("#show-text").show(3000);
+    // })
+
+    // //HIDE
+    // $("#btn").on("click", function () {
+    //     $("#hide-text").hide(2000)
+    // })
+
+    // //SHOW
+    // $("#btn").on("click", function(){
+    //     $("#show-text").show("slow");
+    // })
+
+    //FADE IN
+    // $("#btn").on("click", function(){
+    //     $("div:hidden").first().fadeIn("slow")
+    // })
+
+    //FADE OUT
+    // var count = 1;
+    // $("#btn").on("click", function () {
+    //     $(`#d${count}`).fadeOut("slow");
+    //     count++;
+    // })
+
+
+
+    //FADE TOGGLE
+    // $("#btn").on("click", function () {
+    //         $("div").first().fadeToggle("slow", function(){
+    //             $("#add").append("<p>Finished</p>")
+    //         })
+    // })
+
+    //SLIDE TOGGLE
+    $("#btn").on("click", function () {
+                $("div").slideToggle("slow", function(){
+                    $("#add").append("<p>Finished</p>")
+                })
+        })
+
+
+
+</script>
+
+</html>
+
+<!-- 
+1.Try show,hide,toggle, fadeIn,fadeOut,fadeToggle,slideToggle effects with dropdown.
+
+2.Write a code which moves a div block of size 100px X 100px clockwise to the side of page and return to its
+location(Show a image inside div block) 
+-->
+
+
+<!-- ; display: none;
+; display: none;
+; display: none; -->

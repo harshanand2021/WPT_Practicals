@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 2</title>
+    <script>
+
+        function save(event){
+            event.preventDefault();
+            var name = event.target.name;
+            var email = event.target.email;
+            var dept = event.target.dept;
+            var dob = event.target.dob;
+
+            var marks = grade(event.target.subject, event.target.mark);
+
+            // var sb1 = event.target.sub1.value;
+            // var sb2 = event.target.sub2.value;
+            // var sb3 = event.target.sub3.value;
+
+            var calc = event.target.calc;
+            // new grades(sub)
+            new Student(name, email, dept, dob, marks);
+        }
+
+        var num1 = []
+        function grade(sub, num){
+            var temp = {
+                subject: sub,
+                mark: num
+            }
+            num1.push(temp);
+            return num1;
+        }
+
+
+        function Student(name, email, department, dob, marks, calculateTotalMarks){
+            this.name = name;
+            this.email = email;
+            this.department = department;
+            this.dob = dob;
+            this.marks = marks
+            this.calculateTotalMarks = calculateTotalMarks;
+        }
+
+    </script>
+
+</head>
+<body>
+    
+    <form id="formDetail">
+        
+        <input type="text" name="name">Name:<br>
+        <input type="email" name="email">Email:<br>
+        <input type="text" name="dept">Department:<br>
+        <input type="date" name="dob">DOB:
+        
+        <br>
+        
+        <div id="assesmentDetail">
+            
+            <input type="text" name="subject">Subject 1:
+            <input type="number" name="mark">Subject 1:
+            
+            <br>
+            
+            <input type="text" name="subject">Subject 2:
+            <input type="number" name="mark">Subject 2:
+            
+            <br>
+            
+            <input type="text" name="subject">Subject 3:
+            <input type="number" name="mark">Subject 3:
+
+        </div>
+
+        <br>
+        
+        <input type="number" name="calc">Calculate Total Marks:<br>
+
+        <button onclick="save()" type="submit">SAVE</button>
+
+    </form>
+
+</body>
+<script>
+    document.getElementById("formDetail").addEventListener("submit", save);
+</script>
+</html>
+
+
+<!-- 2.Create a Student object using function constructor.
+Properties: name,email,department,dob, marks(Array of Objects{subject, mark}), calculateTotalMarks -->
